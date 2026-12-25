@@ -1,0 +1,20 @@
+SITE DO PROFESSOR PEDRO SANTOS - COMO PUBLICAR NO GITHUB (GRATIS)
+
+1. Entre em github.com com sua conta professorpedrosantos.
+2. Clique em New repository (novo repositorio).
+3. Nome do repositorio, exatamente assim: professorpedrosantos.github.io
+4. Deixe Public e clique em Create repository.
+5. Na pagina do repositorio, clique em "uploading an existing file".
+6. Arraste para dentro TODOS os arquivos desta pasta:
+   index.html, robots.txt, sitemap.xml e a pasta fotos inteira.
+   (Nao suba o arquivo .zip, suba o conteudo dele.)
+7. Clique em Commit changes.
+8. Va em Settings > Pages. Em Branch, escolha main e / (root). Salve.
+9. Espere 1 a 3 minutos e abra: https://professorpedrosantos.github.io
+
+DEPOIS DE PUBLICAR
+- Coloque esse endereco na bio do Instagram, no YouTube, no LinkedIn e no Lattes.
+- Cadastre o site no Google Search Console (search.google.com/search-console)
+  e peca a indexacao da pagina inicial.
+- Quando registrar professorpedrosantos.com.br no Registro.br, da para
+  ligar o dominio nesse mesmo site sem pagar hospedagem.

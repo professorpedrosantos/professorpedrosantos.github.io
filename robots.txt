@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://professorpedrosantos.github.io/sitemap.xml
